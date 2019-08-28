@@ -24,7 +24,7 @@ When install.php has finished running, refresh your database host and you will s
 
 You are now ready to play with the project by running query.php with parameters :
 - for a query with the postal code : query.php CP 06400
-- for a query with an IP address : query.php IP 83.124.108.120
+- for a query with an IP address : query.php IP 100.124.108.120
 - for a query with GPS coordinates (longitude, latitude) : query.php GPS 0.4 49.0
 
 
